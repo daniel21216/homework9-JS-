@@ -1,0 +1,48 @@
+ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.centered-content {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.tabs {
+    display: flex;
+}
+
+.tabs-title {
+    padding: 20px;
+    background-color: #23201D;
+    color: #937341;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.tabs-title.active {
+    background-color: #937341;
+    color: #23201D;
+}
+
+.tabs-title:hover:not(.active) {
+    background-color: #2d2a26;
+}
+
+.tabs-content {
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+.tabs-content li {
+    display: none;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.tabs-content li.active {
+    display: block;
+}
